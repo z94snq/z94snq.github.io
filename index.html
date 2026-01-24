@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Z94SNQ</title>
+    <link rel="icon" type="image/png" href="favicon.png">
+    <!-- Font: BestTenFont (Free Download: https://flopdesign.booth.pm/items/2747965) -->
+    <style>
+        @font-face {
+            font-family: 'BestTen';
+            src: url('images/BestTen-DOT.otf') format('opentype');
+        }
+        body {
+            margin: 0;
+            min-height: 100vh;
+            background: #fff;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            font-family: 'BestTen', monospace;
+            padding: 40px 20px;
+        }
+        .section {
+            display: grid;
+            padding: 20px;
+        }
+        /* Top Section - Logo */
+        .logo-section {
+            grid-template-columns: auto auto;
+            column-gap: clamp(15px, 4vw, 40px);
+            margin-bottom: clamp(40px, 8vw, 80px);
+        }
+        .main-text {
+            font-size: clamp(45px, 14vw, 140px);
+            line-height: 1;
+            letter-spacing: -0.04em;
+        }
+        .logo {
+            width: clamp(55px, 16vw, 168px);
+            height: clamp(55px, 16vw, 168px);
+            align-self: center;
+            margin-top: 0.6em;
+            image-rendering: pixelated;
+        }
+        .subtitle {
+            font-size: clamp(18px, 5vw, 50px);
+            justify-self: center;
+            margin-top: 0.2em;
+        }
+        /* Bottom Section - Contact */
+        .contact-section {
+            grid-template-columns: auto auto;
+            column-gap: clamp(20px, 5vw, 60px);
+            row-gap: clamp(2px, 0.5vw, 5px);
+        }
+        .site-url {
+            font-size: clamp(18px, 4vw, 50px);
+            justify-self: center;
+        }
+        .qr-code {
+            width: clamp(120px, 28vw, 295px);
+            height: clamp(120px, 28vw, 295px);
+            image-rendering: pixelated;
+            grid-column: 1;
+            justify-self: center;
+        }
+        .links {
+            display: flex;
+            flex-direction: column;
+            gap: clamp(10px, 2vw, 20px);
+            font-size: clamp(14px, 3vw, 50px);
+            grid-column: 2;
+            grid-row: 2;
+            align-self: center;
+        }
+        .links a {
+            color: #000;
+            text-decoration: none;
+        }
+        .links a:hover {
+            color: #666;
+        }
+        @media (max-width: 600px) {
+            .contact-section {
+                grid-template-columns: 1fr;
+                justify-items: center;
+            }
+            .links {
+                grid-row: auto;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Top Section: Logo -->
+    <div class="section logo-section">
+        <div class="main-text">Z94SNQ</div>
+        <img src="images/z94snq_noborder_large.png" alt="Logo" class="logo">
+        <div class="subtitle">[zekkyu]</div>
+    </div>
+    
+    <!-- Bottom Section: Contact -->
+    <div class="section contact-section">
+        <div class="site-url">z94snq.com</div>
+        <img src="images/qr_code.png" alt="QR Code" class="qr-code">
+        <div class="links">
+            <div>Github: <a href="https://github.com/z94snq">z94snq</a></div>
+            <div>X(Twitter): <a href="https://x.com/z94snq">@z94snq</a></div>
+            <div>Email: <a href="mailto:contact@z94snq.com">contact@z94snq.com</a></div>
+        </div>
+    </div>
+</body>
+</html>
